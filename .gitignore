@@ -1,0 +1,17 @@
+﻿# Build & CMake folders
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio & VS Code local files
+.vs/
+.vscode/
+*.user
+*.suo
+x64/
+x86/
+Debug/
+Release/
